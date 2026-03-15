@@ -1,0 +1,221 @@
+/* UNIVERSAL SELECTOR */
+*{
+font-family: Arial;
+margin:10px;
+}
+
+/* ELEMENT SELECTOR */
+p{
+color: darkblue;
+}
+
+/* CLASS SELECTOR */
+.text{
+color:red;
+font-weight:bold;
+}
+
+/* ID SELECTOR */
+#title{
+color:green;
+text-align:center;
+}
+
+/* ATTRIBUTE SELECTORS */
+input[type="text"]{
+border:2px solid blue;
+}
+
+input[checked]{
+accent-color:red;
+}
+
+a[href]{
+color:purple;
+}
+
+/* COMBINATORS */
+
+/* Descendant */
+div p{
+color:orange;
+}
+
+/* Child */
+ul > li{
+color:green;
+}
+
+/* Adjacent */
+h1 + p{
+font-style:italic;
+}
+
+/* General sibling */
+h1 ~ a{
+text-decoration:none;
+}
+
+/* PSEUDO CLASSES */
+
+a:hover{
+color:red;
+}
+
+li:first-child{
+font-weight:bold;
+}
+
+li:last-child{
+color:blue;
+}
+
+li:nth-child(2){
+color:purple;
+}
+
+input:focus{
+background-color:lightyellow;
+}
+
+/* PSEUDO ELEMENTS */
+
+p::first-letter{
+font-size:30px;
+color:red;
+}
+
+p::first-line{
+font-weight:bold;
+}
+
+/* typography */
+
+.font1{
+font-family:'Roboto';
+font-size:30px;
+}
+
+.font2{
+font-family:'Oswald';
+font-size:2em;
+}
+
+.font3{
+font-family:'Pacifico';
+font-size:3rem;
+}
+
+.align{
+text-align:center;
+}
+
+.transform{
+text-transform:uppercase;
+}
+
+.shadow{
+text-shadow:2px 2px 5px gray;
+}
+
+/* background */
+
+.bg1{
+background-color:lightblue;
+padding:40px;
+}
+
+.bg2{
+background-image:url('https://picsum.photos/400');
+background-repeat:no-repeat;
+background-size:cover;
+padding:40px;
+color:white;
+}
+
+.bg3{
+background:linear-gradient(to right,red,yellow);
+padding:40px;
+}
+
+.bg4{
+background:radial-gradient(circle,blue,white);
+padding:40px;
+}
+
+/* image */
+img{
+width:200px;
+margin:10px;
+}
+
+.img1{
+border-radius:20px;
+}
+
+.img2{
+border-radius:50%;
+}
+
+.img3{
+filter:grayscale(100%);
+}
+
+img:hover{
+transform:scale(1.1);
+transition:0.5s;
+}
+
+
+/* buttons */
+button{
+padding:10px 20px;
+border:none;
+cursor:pointer;
+}
+
+.btn1{
+background:blue;
+color:white;
+}
+
+.btn2{
+background:green;
+color:white;
+}
+
+.btn3{
+background:red;
+color:white;
+}
+
+button:hover{
+box-shadow:0 5px 10px gray;
+}
+
+/* cards */
+.card{
+width:300px;
+border:1px solid #ddd;
+padding:15px;
+box-shadow:0 5px 10px gray;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+
+/* Transform */
+.rotate:hover{
+transform:rotate(45deg);
+}
+
+.scale:hover{
+transform:scale(1.5);
+}
+
+.translate:hover{
+transform:translateX(50px);
+}
